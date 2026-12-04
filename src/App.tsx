@@ -149,24 +149,6 @@ const ExperienceItem = ({ date, title, company, description }: { date: string; t
   </div>
 );
 
-const EducationItem = ({ date, degree, school }: { date: string; degree: string; school: string }) => (
-  <div className="relative pl-8 pb-12 border-l border-white/10 last:pb-0">
-    <div className="absolute left-[-5px] top-0 w-2.5 h-2.5 rounded-full bg-lime shadow-[0_0_10px_rgba(212,255,94,0.8)]" />
-    <motion.div 
-      whileHover={{ 
-        y: -10, 
-        boxShadow: "0 30px 60px rgba(212,255,94,0.3)",
-        backgroundColor: "#D4FF5E"
-      }}
-      className="glass p-6 rounded-2xl transition-all duration-500 border border-white/5 group cursor-default"
-    >
-      <span className="text-xs font-mono text-lime mb-2 block uppercase tracking-widest group-hover:text-black transition-colors">{date}</span>
-      <h3 className="text-xl font-bold mb-1 group-hover:text-black transition-colors">{degree}</h3>
-      <p className="text-white/40 text-sm font-medium uppercase tracking-wider group-hover:text-black transition-colors">{school}</p>
-    </motion.div>
-  </div>
-);
-
 interface ProjectCardProps {
   id: string;
   number?: string;
@@ -319,10 +301,9 @@ const Home = () => {
           <div className="hidden md:flex items-center gap-8">
             <NavItem href="#about">About</NavItem>
             <NavItem href="#skills">Skills</NavItem>
-            <NavItem href="#projects">Projects</NavItem>
-            <NavItem href="#education">Education</NavItem>
             <NavItem href="#certifications">Certifications</NavItem>
             <NavItem href="#experience">Experience</NavItem>
+            <NavItem href="#projects">Projects</NavItem>
             <NavItem href="#contact">Contact</NavItem>
           </div>
 
@@ -546,36 +527,6 @@ const Home = () => {
                 "Improve campaigns using data"
               ]}
             />
-          </div>
-        </div>
-      </Section>
-
-      {/* Education Section */}
-      <Section id="education" bg="bg-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-20">
-            <div>
-              <span className="text-lime font-mono text-sm tracking-[0.3em] uppercase mb-4 block">Foundation</span>
-              <h2 className="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-12">Education</h2>
-              
-              <div className="space-y-2">
-                <EducationItem 
-                  date="2021 – 2025"
-                  degree="BBA"
-                  school="Woxsen University"
-                />
-                <EducationItem 
-                  date="2021"
-                  degree="12th (CBSE)"
-                  school="Escorts World School"
-                />
-                <EducationItem 
-                  date="2019"
-                  degree="10th (CBSE)"
-                  school="Escorts World School"
-                />
-              </div>
-            </div>
           </div>
         </div>
       </Section>

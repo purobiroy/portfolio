@@ -32,18 +32,21 @@ export const projects: Project[] = [
     ],
     image: "https://i.ibb.co/YnXD1J9/gjhgvjhhhhhhhhhh.png",
     challenge:
-      "Making nutrition products and their benefits easier to understand while creating engaging content that could attract the right audience and generate enquiries.",
+      "With a relatively limited product range, the challenge was to keep the audience interested without repeatedly presenting the same products through similar content. While celebrity associations and a strong marketing budget offered an advantage, the brand needed fresh ways to communicate product value and maintain audience engagement.",
     solution: "",
     solutionPoints: [
-      "Planned content and campaign ideas in collaboration with the brand owners.",
-      "Scripted and copywrote video shoots, including content featuring Tiger Shroff.",
-      "Developed short-form video concepts for new flavour launches and product promotions.",
-      "Contributed to creative planning, shoot execution and campaign development."
+      "Shifted the content approach towards informative and engaging product storytelling.",
+      "Explored creative ways to showcase products through recipes, practical applications and different usage ideas.",
+      "Developed short-form video concepts to make product information easier to understand.",
+      "Leveraged celebrity associations and influencer collaborations to strengthen product recognition.",
+      "Scripted and copywrote video shoots, including campaigns featuring Tiger Shroff.",
+      "Collaborated directly with brand owners on campaign concepts, planning and execution."
     ],
     results: [
       "Campaigns contributed to increased enquiries and lead generation.",
       "Campaign performance reached up to ₹3 lakh in a single day.",
-      "Developed engaging product-focused content and celebrity-led campaign creatives."
+      "Introduced more varied product-focused content and campaign formats.",
+      "Developed celebrity-led and informative campaign creatives."
     ]
   },
   {
@@ -62,18 +65,20 @@ export const projects: Project[] = [
     ],
     image: "https://i.ibb.co/jk0qHZ5m/7e36c5b3-7318-4bf0-98ee-ca5d80439f81.png",
     challenge:
-      "Building stronger brand visibility and recognition in the competitive premium footwear space while maintaining a consistent brand identity.",
+      "As a premium footwear brand, Saalvi needed to communicate the quality and craftsmanship behind its products while building consumer trust. The challenge was to help potential customers understand the value of the footwear beyond its appearance and price point.",
     solution: "",
     solutionPoints: [
-      "Developed content ideas aligned with the brand's premium positioning.",
-      "Focused on engaging, shareable and visually appealing creatives.",
-      "Contributed to content calendars and Instagram campaign planning.",
-      "Worked on audience engagement and brand communication."
+      "Introduced customer reviews and testimonials through Instagram Stories and highlights to build transparency and social proof.",
+      "Made customer experiences a visible part of the brand's communication.",
+      "Explored visually engaging, process-driven content showcasing how the footwear was made.",
+      "Developed satisfying, detail-oriented Reels around craftsmanship and production to capture attention and encourage viewers to keep watching.",
+      "Focused on shareable creatives and content that reinforced the brand's premium positioning."
     ],
     results: [
       "Instagram following grew from approximately 57K to 64.7K in three months.",
-      "Strengthened the brand's digital presence and audience reach.",
-      "Established more consistent and recognisable content communication."
+      "Strengthened the brand's social proof through publicly shared customer experiences.",
+      "Created more engaging content around craftsmanship, product quality and customer trust.",
+      "Improved consistency in the brand's Instagram communication."
     ]
   },
   {
@@ -82,7 +87,7 @@ export const projects: Project[] = [
     title: "BUILDING A BRAND FROM SCRATCH.",
     category: "Branding · Creative Direction",
     description:
-      "Worked on end-to-end startup branding for a medical apparel and scrubs brand, shaping its visual identity, creative direction and digital presence.",
+      "Worked on establishing Caregear, a medical apparel and scrubs startup, across branding, visual identity, website development, content strategy and initial influencer outreach.",
     longDescription: "",
     tags: [
       "Brand Identity",
@@ -93,18 +98,23 @@ export const projects: Project[] = [
     ],
     image: "https://i.ibb.co/8ghpgryJ/layout11111.png",
     challenge:
-      "Establishing a distinct brand identity for a new medical apparel business and creating a consistent visual language that could translate across digital platforms.",
+      "The brand was in its early stages, with a limited initial budget and an existing identity that needed rethinking. There were differences in opinion around the original logo and branding direction, making it important to establish a stronger visual identity without losing sight of the startup's budget and positioning.",
     solution: "",
     solutionPoints: [
-      "Developed the brand logo and visual identity.",
-      "Defined the overall aesthetic and visual communication.",
-      "Planned creative direction for videos and social media content.",
-      "Worked on content calendars and brand presentation."
+      "Worked with the client to reassess the existing branding direction and presented the case for a visual identity refresh.",
+      "Developed a new logo, colour palette and overall brand aesthetic.",
+      "Created the brand website to establish its initial digital presence.",
+      "Planned the initial content strategy and calendar, prioritising brand introduction, product awareness and unique selling points (USPs).",
+      "Researched and shortlisted relevant influencers for potential collaborations.",
+      "Conducted influencer outreach and negotiated within the available budget.",
+      "Successfully secured a collaboration with a creator with approximately 72K followers through budget negotiation."
     ],
     results: [
-      "Established a cohesive visual identity from the ground up.",
-      "Developed a consistent creative direction across brand touchpoints.",
-      "Created a foundation for the brand's digital communication and content."
+      "Established a refreshed visual identity and cohesive brand direction.",
+      "Developed the brand's initial website and social media content foundation.",
+      "Created a structured content roadmap for introducing the brand and its products.",
+      "Secured an approximately 72K-follower influencer collaboration within the startup's budget.",
+      "Helped establish the initial groundwork for Caregear's digital presence and brand recognition."
     ]
   },
   {
@@ -113,7 +123,7 @@ export const projects: Project[] = [
     title: "GROWING AN AUDIENCE FROM ZERO.",
     category: "YouTube · Organic Growth",
     description:
-      "Contributed to building Rainbow Reiki Care's YouTube presence from scratch, supporting its content development and organic audience growth.",
+      "Contributed to building Rainbow Reiki Care's YouTube presence from scratch, working across content experimentation, thumbnail strategy, language variations and organic audience growth.",
     longDescription: "",
     tags: [
       "YouTube Strategy",
@@ -123,17 +133,21 @@ export const projects: Project[] = [
     ],
     image: "https://i.ibb.co/5g2RK6Qt/unnnnnnnnnnsssssd.png",
     challenge:
-      "Building an audience and establishing a digital presence for a brand starting without an existing YouTube community.",
+      "Starting without a defined content strategy, the channel initially relied on varied and experimental content formats. It took nearly two years of experimentation to understand YouTube's dynamics and identify what resonated with its audience. Cleaner, minimal thumbnail designs did not always translate into positive subscriber responses.",
     solution: "",
     solutionPoints: [
-      "Contributed to content planning and development.",
-      "Supported the channel's organic growth initiatives.",
-      "Focused on building consistent content and audience reach."
+      "Experimented with different content formats, thumbnail styles and presentation approaches.",
+      "Explored content in multiple languages to understand audience preferences.",
+      "Analysed subscriber responses to different visual styles and content packaging.",
+      "Identified a stronger audience preference for information-heavy, structured AI-generated thumbnails.",
+      "Adapted the visual strategy to align with actual audience behaviour rather than conventional design preferences.",
+      "Gradually established a more consistent, audience-led content approach."
     ],
     results: [
-      "Grew the YouTube channel from zero to 10K subscribers.",
-      "Established an organic audience for the brand.",
-      "Built a foundation for continued channel growth."
+      "Grew the YouTube channel from scratch to 10K subscribers.",
+      "Identified thumbnail styles and content formats that better resonated with the existing audience.",
+      "Developed practical insights into audience behaviour through continuous experimentation.",
+      "Established a more consistent direction for organic channel growth."
     ]
   },
   {
