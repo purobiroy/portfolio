@@ -49,13 +49,23 @@ export const ProjectPage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <span className="px-4 py-1.5 rounded-full bg-lime/10 border border-lime/20 text-lime text-xs font-bold uppercase tracking-widest mb-6 inline-block">
+            <p className="text-lime text-xs font-mono font-bold uppercase tracking-[0.22em] mb-4">
               {project.category}
-            </span>
-            <h1 className="text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none mb-8">
+            </p>
+            {project.client && (
+              <p className="text-xl md:text-2xl font-bold uppercase tracking-[0.14em] text-white/75 mb-3">
+                {project.number ? `${project.number} ${project.client}` : project.client}
+              </p>
+            )}
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-none mb-8">
               {project.title}
             </h1>
-            <p className="text-2xl md:text-3xl text-white/60 font-light max-w-4xl leading-relaxed">
+            {project.solutionPoints && (
+              <p className="text-xs font-mono text-lime uppercase tracking-[0.24em] mb-3">
+                Overview
+              </p>
+            )}
+            <p className="text-xl md:text-2xl text-white/70 font-light max-w-4xl leading-relaxed">
               {project.description}
             </p>
           </motion.div>
@@ -83,23 +93,38 @@ export const ProjectPage = () => {
           <div className="lg:col-span-8 space-y-16">
             <div className="space-y-6">
               <h2 className="text-3xl font-black uppercase tracking-tighter flex items-center gap-4">
-                <Zap className="text-lime w-8 h-8" /> The Challenge
+                <Zap className="text-lime w-8 h-8" /> {project.solutionPoints ? 'Challenge' : 'The Challenge'}
               </h2>
-              <p className="text-lg text-white/60 leading-relaxed">
+              <p className="text-lg text-white/70 leading-relaxed">
                 {project.challenge}
               </p>
             </div>
 
             <div className="space-y-6">
               <h2 className="text-3xl font-black uppercase tracking-tighter flex items-center gap-4">
-                <Target className="text-lime w-8 h-8" /> The Solution
+                <Target className="text-lime w-8 h-8" /> {project.solutionPoints ? 'Solution' : 'The Solution'}
               </h2>
-              <p className="text-lg text-white/60 leading-relaxed">
-                {project.solution}
-              </p>
-              <p className="text-lg text-white/60 leading-relaxed">
-                {project.longDescription}
-              </p>
+              {project.solutionPoints && project.solutionPoints.length > 0 ? (
+                <ul className="space-y-4 text-lg text-white/70 leading-relaxed">
+                  {project.solutionPoints.map((point, idx) => (
+                    <li key={idx} className="flex items-start gap-3">
+                      <span aria-hidden="true" className="text-lime mt-1">•</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <>
+                  <p className="text-lg text-white/60 leading-relaxed">
+                    {project.solution}
+                  </p>
+                  {project.longDescription && (
+                    <p className="text-lg text-white/60 leading-relaxed">
+                      {project.longDescription}
+                    </p>
+                  )}
+                </>
+              )}
             </div>
           </div>
 
@@ -110,7 +135,7 @@ export const ProjectPage = () => {
               </h3>
               <ul className="space-y-4">
                 {project.results.map((result, i) => (
-                  <li key={i} className="flex items-start gap-3 text-white/60 text-sm">
+                  <li key={i} className="flex items-start gap-3 text-white/70 text-sm leading-relaxed">
                     <CheckCircle2 className="text-lime w-5 h-5 shrink-0" />
                     {result}
                   </li>
@@ -118,13 +143,16 @@ export const ProjectPage = () => {
               </ul>
             </div>
 
-            <div className="space-y-6 px-4">
-              <h3 className="text-xs font-mono text-lime uppercase tracking-[0.3em]">Technologies</h3>
-              <div className="flex flex-wrap gap-2">
+            <div className="space-y-4 px-4">
+              <h3 className="text-xs font-mono text-lime uppercase tracking-[0.3em]">Capabilities</h3>
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2 text-xs font-medium text-white/65">
                 {project.tags.map((tag, i) => (
-                  <span key={i} className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[10px] font-bold uppercase tracking-widest text-white/40">
-                    {tag}
-                  </span>
+                  <React.Fragment key={i}>
+                    <span>{tag}</span>
+                    {i < project.tags.length - 1 && (
+                      <span aria-hidden="true" className="text-lime/50">·</span>
+                    )}
+                  </React.Fragment>
                 ))}
               </div>
             </div>

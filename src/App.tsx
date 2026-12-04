@@ -169,6 +169,8 @@ const EducationItem = ({ date, degree, school }: { date: string; degree: string;
 
 interface ProjectCardProps {
   id: string;
+  number?: string;
+  client?: string;
   title: string;
   category: string;
   description: string;
@@ -176,56 +178,91 @@ interface ProjectCardProps {
   image: string;
 }
 
-const ProjectCard: React.FC<ProjectCardProps> = ({ id, title, category, description, tags, image }) => (
-  <motion.div 
-    whileHover={{ 
-      y: -10,
-      boxShadow: "0 30px 60px rgba(0,0,0,0.5)",
-    }}
-    whileTap={{ scale: 0.98 }}
-    className="group relative bg-white/5 rounded-[2.5rem] overflow-hidden border border-white/10 hover:border-lime/30 transition-all duration-500 cursor-pointer"
-  >
-    <div className="aspect-[16/10] overflow-hidden relative">
-      <img 
-        src={image} 
-        alt={title} 
-        className="w-full h-full object-cover transition-all duration-700"
-        referrerPolicy="no-referrer"
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-forest via-transparent to-transparent opacity-60" />
-      <div className="absolute top-6 left-6">
-        <span className="px-4 py-1.5 rounded-full bg-forest/80 backdrop-blur-md border border-white/10 text-lime text-[10px] font-bold uppercase tracking-widest">
-          {category}
-        </span>
-      </div>
-    </div>
-    
-    <div className="p-8 md:p-10">
-      <h3 className="text-3xl font-black uppercase tracking-tighter mb-4 group-hover:text-lime transition-colors">
-        {title}
-      </h3>
-      <p className="text-white/50 text-sm leading-relaxed mb-8 line-clamp-2">
-        {description}
-      </p>
-      
-      <div className="flex flex-wrap gap-2 mb-8">
-        {tags.map((tag, i) => (
-          <span key={i} className="text-[10px] font-mono text-white/30 uppercase tracking-wider border border-white/5 px-2 py-1 rounded">
-            {tag}
-          </span>
-        ))}
-      </div>
-      
-      <Link 
+const ProjectCard: React.FC<ProjectCardProps> = ({
+  id,
+  number,
+  client,
+  title,
+  category,
+  description,
+  tags,
+  image,
+}) => {
+  const fullTitle = client ? `${number ? `${number} ` : ''}${client}` : title;
+
+  return (
+    <motion.div
+      whileHover={{
+        y: -8,
+        boxShadow: "0 30px 60px rgba(0,0,0,0.45)",
+      }}
+      whileTap={{ scale: 0.99 }}
+      className="group relative bg-white/5 rounded-[2.5rem] overflow-hidden border border-white/10 hover:border-lime/30 transition-all duration-500 flex flex-col"
+    >
+      <Link
         to={`/project/${id}`}
-        className="inline-flex items-center gap-2 text-lime font-bold uppercase tracking-widest text-xs group/link"
+        aria-label={client ? `${fullTitle} — ${title}` : title}
+        className="aspect-[16/10] overflow-hidden relative block"
       >
-        Explore Project 
-        <ArrowRight className="w-4 h-4 group-hover/link:translate-x-2 transition-transform" />
+        <img
+          src={image}
+          alt={client ? `${fullTitle} — ${title}` : title}
+          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+          referrerPolicy="no-referrer"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-forest via-transparent to-transparent opacity-60" />
       </Link>
-    </div>
-  </motion.div>
-);
+
+      <div className="p-8 md:p-10 flex flex-col justify-between flex-1">
+        <div>
+          <p className="text-[11px] font-mono text-lime uppercase tracking-[0.22em] mb-3">
+            {category}
+          </p>
+
+          {client ? (
+            <>
+              <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white group-hover:text-lime transition-colors mb-1.5">
+                {fullTitle}
+              </h3>
+              <p className="text-xs md:text-sm font-bold uppercase tracking-[0.16em] text-lime/90 mb-4">
+                {title}
+              </p>
+            </>
+          ) : (
+            <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tight text-white group-hover:text-lime transition-colors mb-4">
+              {title}
+            </h3>
+          )}
+
+          <p className="text-white/65 text-sm leading-relaxed mb-7 line-clamp-2">
+            {description}
+          </p>
+        </div>
+
+        <div>
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 mb-8 text-xs font-medium text-white/55">
+            {tags.map((tag, i) => (
+              <React.Fragment key={i}>
+                <span>{tag}</span>
+                {i < tags.length - 1 && (
+                  <span aria-hidden="true" className="text-lime/50">·</span>
+                )}
+              </React.Fragment>
+            ))}
+          </div>
+
+          <Link
+            to={`/project/${id}`}
+            className="inline-flex items-center gap-2 text-lime font-bold uppercase tracking-widest text-xs group/link whitespace-nowrap"
+          >
+            <span>Explore Project</span>
+            <ArrowRight className="w-4 h-4 animate-slide-x group-hover/link:translate-x-2 transition-transform" />
+          </Link>
+        </div>
+      </div>
+    </motion.div>
+  );
+};
 
 const Home = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -601,14 +638,28 @@ const Home = () => {
             
             <div className="space-y-2">
               <ExperienceItem 
-                date="sept 2025 – current"
-                title="Digital Marketing specialist"
+                date="May 2026 – July 2026"
+                title="Digital Marketing"
+                company="Brilliant Brains Digital Marketing Agency"
+                description={[
+                  "Managed social media strategy, content planning, creative ideation, copywriting, and campaign execution across brands.",
+                  "Developed AI-generated content, visual creatives, videos, marketing assets, and brand storytelling.",
+                  "Conducted trend, competitor, audience, SEO, AEO, and AI search research.",
+                  "Supported influencer marketing through creator research, outreach, evaluation, and budget negotiation.",
+                  "Developed website funnels, landing pages, and lead-generation pipelines.",
+                  "Monitored campaign performance, analytics, and audience insights to optimize content strategies.",
+                  "Collaborated with creative, SEO, PPC, and strategy teams to deliver integrated marketing initiatives."
+                ]}
+              />
+              <ExperienceItem 
+                date="September 2025 – April 2026"
+                title="Digital Marketing"
                 company="ISHANAA"
                 description={[
-                  "end-to-end SEO strategy, SEM",
-                  "optimized social media strategy (Instagram-focused), E-MAIL Marketing",
-                  "content & campaign strategies aligned with marketing funnel",
-                  "data-driven decision making using analytics tools (GA4, platform insights)"
+                  "Managed Instagram-focused social media strategy and Email Marketing",
+                  "End-to-end SEO strategy, SEM",
+                  "Content & campaign strategies aligned with marketing funnel",
+                  "Data-driven decision making using analytics tools (GA4, platform insights)"
                 ]}
               />
               <ExperienceItem 
@@ -664,11 +715,13 @@ const Home = () => {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-10 lg:gap-16">
+          <div className="grid md:grid-cols-2 gap-10 lg:gap-12">
             {projects.map((project) => (
-              <ProjectCard 
+              <ProjectCard
                 key={project.id}
                 id={project.id}
+                number={project.number}
+                client={project.client}
                 title={project.title}
                 category={project.category}
                 description={project.description}

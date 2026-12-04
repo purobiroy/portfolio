@@ -1,5 +1,7 @@
 export interface Project {
   id: string;
+  number?: string;
+  client?: string;
   title: string;
   category: string;
   description: string;
@@ -9,9 +11,131 @@ export interface Project {
   results: string[];
   challenge: string;
   solution: string;
+  solutionPoints?: string[];
 }
 
 export const projects: Project[] = [
+  {
+    id: "one-science-nutrition",
+    client: "ONE SCIENCE NUTRITION",
+    title: "CAMPAIGNS THAT CONVERT.",
+    category: "Campaign Strategy · Content Marketing",
+    description:
+      "Worked closely with the brand owners on content strategy, campaign planning and execution, contributing to product storytelling, creative concepts, scripting and video production.",
+    longDescription: "",
+    tags: [
+      "Campaign Planning",
+      "Copywriting",
+      "Video Scripting",
+      "Creative Strategy",
+      "Lead Generation"
+    ],
+    image: "https://i.ibb.co/YnXD1J9/gjhgvjhhhhhhhhhh.png",
+    challenge:
+      "Making nutrition products and their benefits easier to understand while creating engaging content that could attract the right audience and generate enquiries.",
+    solution: "",
+    solutionPoints: [
+      "Planned content and campaign ideas in collaboration with the brand owners.",
+      "Scripted and copywrote video shoots, including content featuring Tiger Shroff.",
+      "Developed short-form video concepts for new flavour launches and product promotions.",
+      "Contributed to creative planning, shoot execution and campaign development."
+    ],
+    results: [
+      "Campaigns contributed to increased enquiries and lead generation.",
+      "Campaign performance reached up to ₹3 lakh in a single day.",
+      "Developed engaging product-focused content and celebrity-led campaign creatives."
+    ]
+  },
+  {
+    id: "saalvi-by-karigar",
+    client: "SAALVI BY KARIGAR",
+    title: "FROM VISIBILITY TO RECOGNITION.",
+    category: "Organic Growth · Social Media",
+    description:
+      "Contributed to strengthening the brand's Instagram presence through content planning, creative campaigns, brand storytelling and audience engagement.",
+    longDescription: "",
+    tags: [
+      "Instagram Growth",
+      "Content Strategy",
+      "Brand Storytelling",
+      "Social Media Marketing"
+    ],
+    image: "https://i.ibb.co/jk0qHZ5m/7e36c5b3-7318-4bf0-98ee-ca5d80439f81.png",
+    challenge:
+      "Building stronger brand visibility and recognition in the competitive premium footwear space while maintaining a consistent brand identity.",
+    solution: "",
+    solutionPoints: [
+      "Developed content ideas aligned with the brand's premium positioning.",
+      "Focused on engaging, shareable and visually appealing creatives.",
+      "Contributed to content calendars and Instagram campaign planning.",
+      "Worked on audience engagement and brand communication."
+    ],
+    results: [
+      "Instagram following grew from approximately 57K to 64.7K in three months.",
+      "Strengthened the brand's digital presence and audience reach.",
+      "Established more consistent and recognisable content communication."
+    ]
+  },
+  {
+    id: "caregear",
+    client: "CAREGEAR",
+    title: "BUILDING A BRAND FROM SCRATCH.",
+    category: "Branding · Creative Direction",
+    description:
+      "Worked on end-to-end startup branding for a medical apparel and scrubs brand, shaping its visual identity, creative direction and digital presence.",
+    longDescription: "",
+    tags: [
+      "Brand Identity",
+      "Logo Design",
+      "Creative Direction",
+      "Visual Strategy",
+      "Content Planning"
+    ],
+    image: "https://i.ibb.co/8ghpgryJ/layout11111.png",
+    challenge:
+      "Establishing a distinct brand identity for a new medical apparel business and creating a consistent visual language that could translate across digital platforms.",
+    solution: "",
+    solutionPoints: [
+      "Developed the brand logo and visual identity.",
+      "Defined the overall aesthetic and visual communication.",
+      "Planned creative direction for videos and social media content.",
+      "Worked on content calendars and brand presentation."
+    ],
+    results: [
+      "Established a cohesive visual identity from the ground up.",
+      "Developed a consistent creative direction across brand touchpoints.",
+      "Created a foundation for the brand's digital communication and content."
+    ]
+  },
+  {
+    id: "rainbow-reiki-care",
+    client: "RAINBOW REIKI CARE",
+    title: "GROWING AN AUDIENCE FROM ZERO.",
+    category: "YouTube · Organic Growth",
+    description:
+      "Contributed to building Rainbow Reiki Care's YouTube presence from scratch, supporting its content development and organic audience growth.",
+    longDescription: "",
+    tags: [
+      "YouTube Strategy",
+      "Organic Growth",
+      "Content Development",
+      "Audience Building"
+    ],
+    image: "https://i.ibb.co/5g2RK6Qt/unnnnnnnnnnsssssd.png",
+    challenge:
+      "Building an audience and establishing a digital presence for a brand starting without an existing YouTube community.",
+    solution: "",
+    solutionPoints: [
+      "Contributed to content planning and development.",
+      "Supported the channel's organic growth initiatives.",
+      "Focused on building consistent content and audience reach."
+    ],
+    results: [
+      "Grew the YouTube channel from zero to 10K subscribers.",
+      "Established an organic audience for the brand.",
+      "Built a foundation for continued channel growth."
+    ]
+  },
   {
     id: "healthcare-website",
     title: "A doc needs a WEBSITE!",
@@ -44,14 +168,13 @@ export const projects: Project[] = [
     challenge: "The client wanted to attract the right audience for a niche wellness webinar and convert them into paid attendees, while standing out in a space built heavily on trust and authenticity.",
     solution: "The campaign started with defining the ideal target audience, including people interested in spirituality, healing, meditation, and wellness practices. Audience segmentation was done based on interests, behaviors, and demographics to ensure highly relevant reach.Ad creatives were designed with calming visuals and trust-building messaging, highlighting the benefits of Reiki, the credibility of the Grandmaster, and the value of attending the webinar. Multiple ad copies were tested to identify what resonated best with the audience. A simple funnel was created: users clicked on the ad and were directed to a landing page with detailed information about the webinar, including benefits, testimonials, and session details. Strong call-to-actions like 'Reserve Your Spot' were placed strategically.To drive conversions, a clear payment step was integrated where users could securely book their seat after registration. Follow-up communication (via WhatsApp or email) was planned to remind users and reduce drop-offs.Performance was monitored and optimized by tracking clicks, engagement, and conversions, ensuring the campaign continuously improved. The overall strategy focused on building trust, educating the audience, and guiding them smoothly from interest to paid participation."
   },
-
   {
     id: "Local SEO",
     title: "Best FETAL-CARE doc near me.",
     category: "Performance",
     description: "Enhanced the online visibility of a doctor at Rainbow Hospital, Hyderabad using targeted local SEO strategies.",
     longDescription: "Focused on improving local search presence through Google Business Profile optimization, local keyword targeting, and on-page SEO improvements. Tools like Google Search Console, Google Analytics (GA4), and Keyword Planner were used to monitor and refine performance.",
-    tags: ["Brand Identity", "Local SEO", "Google Business Profile", "Keyword Research, Analytics"],
+    tags: ["Brand Identity", "Local SEO", "Google Business Profile", "Keyword Research", "Analytics"],
     image: "https://i.ibb.co/C5JqDDcw/Whats-App-Image-2026-03-27-at-01-03-41.jpg",
     results: [
       "Improved local search visibility",
